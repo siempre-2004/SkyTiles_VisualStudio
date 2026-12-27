@@ -1,4 +1,17 @@
-**Overview**
-The program has three maps, one is a small map with 32*32 tiles, one is a large map with 1024*1024, and one is a medium map with 128*128, players can switch back and forth between the large map and the small map by using the tab key, switch to the medium map through the R key.The camera target is not in the center of the map at first. The following are the functions of the large and small maps: F key as a switch, G key as a key to perform frustum culling, and press C key to limit the camera to a certain range(After clicking the C key, clicking the Tab key will still lock, so you need to click the C key again to unlock it). Press the space key to redistribute all the tiles' position.
+# SkyTiles
 
-**Demo Website**https://huskytiles.creght.site/
+A 32 × 32 map fits in 1,024 tiles. The largest map here has 1,048,576. How much of it should the renderer visit when the camera barely moves?
+
+[Camera and rendering notes](https://siempre-2004.github.io/projects/skytiles.html) · [CLion version for macOS](https://github.com/siempre-2004/SkytilesMap_ClionMac)
+
+## Compare the two views
+
+Open [raylib_template.sln](raylib_template.sln) in Visual Studio 2022 with the C++ desktop tools. Select **Debug / x64** and press F5. Run from the repository root so the program can find `Source/sky.png` and the tilesheet. Dependencies are under `External/`.
+
+1. Pan with the arrow keys. **Tab** switches between the 32 × 32 and 1024 × 1024 maps. **R** selects the 128 × 128 map.
+2. On the large map, press **F** to enable the chunk renderer, then **G** to toggle culling. Follow the same stretch of map with culling on and off. Turning F off also resets G.
+3. Press **Space** to shuffle tiles. On the small map, **C** toggles the camera constraint. If the lock follows you to another map, return to the small map to release it.
+
+## A slower camera
+
+[Fork SkyTiles](https://github.com/siempre-2004/SkyTiles_VisualStudio/fork) and change `move_speed` from `500.0f` to `150.0f` in [Source/app.cpp](Source/app.cpp). Rebuild and pan slowly across a chunk boundary. Watch the edge of the screen for tiles that appear late.
