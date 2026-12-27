@@ -2,7 +2,7 @@
 
 A 32 × 32 map fits in 1,024 tiles. The largest map here has 1,048,576. How much of it should the renderer visit when the camera barely moves?
 
-[Try the tile map in your browser](https://siempre-2004.github.io/projects/skytiles.html#tile-lab) · [CLion version for macOS](https://github.com/siempre-2004/SkytilesMap_ClionMac)
+[Try the tile map in your browser](https://siempre-2004.github.io/projects/skytiles.html#tile-lab) · [Original demo on Google Drive](https://drive.google.com/file/d/1Vat6sJopQUEhvtTQxwIkVBK4aIclRVku/view?usp=sharing) · [CLion version for macOS](https://github.com/siempre-2004/SkytilesMap_ClionMac)
 
 ## Compare the two views
 
